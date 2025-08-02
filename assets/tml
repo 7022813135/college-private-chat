@@ -1,0 +1,4 @@
+college-private-chat/
+├── backend/        ← Node.js + Socket.IO API
+├── frontend/       ← React client
+├── README.md
